@@ -1,0 +1,20 @@
+{
+  "name": "diffctx",
+  "package": "diffctx",
+  "version": "1.0.0",
+  "title": "مكتبة diffctx للغة APL",
+  "description": "مكتبة diffctx للغة APL. كلمات عربية للغة APL تلف حزمة diffctx.",
+  "entry": "diffctx_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "diffctx"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "diffctx"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-diffctx"
+}
