@@ -1,3 +1,5 @@
+Last updated: 2026-12-23
+
 # مكتبة diffctx للغة APL
 
 مكتبة diffctx للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `diffctx`.
